@@ -151,7 +151,7 @@
     comment: >
       OP https://forums.beamdog.com/discussion/58941/mod-bgeenpc-tweaks-for-bgee-sod-bg2ee-eet
       original download https://us.v-cdn.net/5019558/uploads/editor/sd/k7icmh3du8p3.zip
-    components:
+    components: ask
       # Not needed with NPC_EE
       #- 30 # Convenient NPCs
       #- 42 # Make Dynaheir a Sorcerer
@@ -161,11 +161,11 @@
       #- 49 # Make Safana a Swashbuckler
       #- 50 # Shar-Teel's Class -> Make Shar-Teel a Berserker
       #- 52 # Make Skie a Shadowdancer
-      - 60 # Dual Class Friendly Stats for Branwen, Dynaheir, Safana and Xzar
+      #- 60 # Dual Class Friendly Stats for Branwen, Dynaheir, Safana and Xzar
     location:
-      github_user: mleduque
+      github_user: smeagolheart
       repository: s9-S9BGEENPCTWEAKS
-      branch: master
+      tag: v1.2a
   - name: bgeespawn
     description: BGEE Leveled Spawns Mod
     installation:
