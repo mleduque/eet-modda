@@ -295,7 +295,8 @@
     location:
       github_user: Argent77
       repository: A7-MiscTweak
-      commit: 093c95b683339ac70e92 # 1.3 plus compat fix for ammo
+      release: v1.4
+      asset: A7-MiscTweaks-v1.4.iemod
   - name: enchant
     description: "Dee's 'Enchant the Missile Launchers: A Small Ranged Weapon Tweak'"
     original_thread: https://forums.beamdog.com/discussion/58374/enchant-the-missile-launchers-ranged-weapon-tweak
