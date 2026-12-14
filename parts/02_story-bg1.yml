@@ -415,8 +415,8 @@
     location:
       github_user: HotaruPL
       repository: Chronicles-of-the-Sword-Coast
-      release: CotSCV1.4 
-      asset: Chronicles.of.the.Sword.Coast.v1.4.zip
+      release: v.1.6
+      asset: cotsc-1.6.iemod
 
   - name: candlekeep_revisited
     description:  Candlekeep Revisited

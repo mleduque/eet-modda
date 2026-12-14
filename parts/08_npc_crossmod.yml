@@ -93,6 +93,14 @@
     description: crossmod for candlekeep revisited (crossmod)
     components:
       - 4 # Candlekeep Revisited: Osprey for SoD - Crossmod with Lava's Arkanis
+  - name: CotSCCrossmod
+    description: Chronicles of the Sword Coast — Crossmod Pack
+    components: ask
+    location:
+      github_user: HotaruPL
+      repository: Chronicles-of-the-Sword-Coast-Crossmod-Pack
+      release: Crossmod-v1.1
+      asset: cotsccrossmod-1.1-test.iemod
 
   - name: npcflirt
     description: BioWare NPC Flirt Packs for BGII!
