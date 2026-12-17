@@ -1141,18 +1141,18 @@
         quest, allowing you to permanently destroy Hexxat and save Clara.
       - If Anomen fails his paladin trial, this component adds extensive content for his Chaotic Neutral
         alignment. With Clara's influence, Anomen might still achieve his goal of becoming a real paladin.
-    components:
-      - 0 # Clara et Anomen Sombre: Version 1.4.4
-      - 1 # Portrait optionnel pour Clara dans le style de BG2: Version 1.4.4
+    components: ask
+      #- 0 # Clara et Anomen Sombre: Version 1.4.4
+      #- 1 # Portrait optionnel pour Clara dans le style de BG2: Version 1.4.4
     location:
       github_user: trow
       repository: LivingClara
-      branch: main
-      refresh: 4days
-      replace:
-        - file_globs: [ 'LivingClara.tp2' ]
-          replace: 'ACTION_READLN how'
-          with: 'OUTER_SPRINT ~how~ 2'
+      release: v1.6.8
+      asset: LivingClara-Version_1.6.8.iemod
+      #replace:
+      #  - file_globs: [ 'LivingClara.tp2' ]
+      #    replace: 'ACTION_READLN how'
+      #    with: 'OUTER_SPRINT ~how~ 2'
   - name: Derats_Defis
     description: Telim'Gar's Insurmountable Challenges
     overview: |
