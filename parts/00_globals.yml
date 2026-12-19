@@ -17,8 +17,8 @@ locations:
     ajantisbg1:
       github_user: Gibberlings3
       repository: Ajantis_BG1_Expansion
-      release: v22
-      asset: ajantis-bg1-expansion-modification-22.iemod
+      release: v23
+      asset: ajantis-bg1-expansion-modification-23.iemod
       replace:
         - file_globs: ["lib/ajantis_bgt.tpa", "lib/ajantis_tutu.tpa", "lib/ajantis_bgee.tpa"]
           replace: 'RealSetGlobalTimer("C#AjantisFPTimer","GLOBAL",500)'
