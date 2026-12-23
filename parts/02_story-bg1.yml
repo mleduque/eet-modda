@@ -217,8 +217,8 @@
     location:
       github_user: AciferBG
       repository: Loretakers
-      release: v2.8
-      asset: Loretakers_V2.8.zip
+      release: v3.1
+      asset: Loretakers_V3.1.zip
 
   # must be after Loretakers
   - name: JA#BGT_AdvPack

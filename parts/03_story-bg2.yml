@@ -352,8 +352,8 @@
       homepage: https://baldurs-gate.de/index.php?resources/dark-tidings.65/
       github_user: AciferBG
       repository: Dark-Tidings
-      release: v3.2
-      asset: Dark_Tidings_v3.2.zip
+      release: v3.4
+      asset: Dark_Tidings_v3.4.zip
   - name: godcall
     overview: Call of the Lost Goddess
     description: |
@@ -380,8 +380,8 @@
     location:
       github_user: AciferBG
       repository: Call-of-the-Lost-Goddess
-      release: v3.2
-      asset: Call_of_the_lost_goddess_V_3.2.zip
+      release: v3.4
+      asset: Call_of_the_lost_goddess_V_3.4.zip
   - name: ThroneoftheMadGod
     description: Throne of the Mad God
     summary: >
@@ -428,8 +428,8 @@
     location:
       github_user: AciferBG
       repository: Poisoned-Pathways
-      release: v1.7
-      asset: Poisoned_Pathways_V_1.7.zip
+      release: v1.9
+      asset: Poisoned_Pathways_V_1.9.zip
       size_hint: 132Mb
 
   # Glittergear
